@@ -165,9 +165,8 @@ function make_replicator(tier, ingredients, research_prerequisites, research_cos
 		energy_source = {
 			type = "electric",
 			usage_priority = "secondary-input",
-			emissions = {
-				amount = pollution_base * pollution_factor ^ (tier - 1),
-				per_minute = 1,
+			emissions_per_minute = {
+				["pollution"] = pollution_base * pollution_factor ^ (tier - 1),
 			},
 		},
 		energy_usage = power_consumption .. "kW",
